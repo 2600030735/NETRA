@@ -69,22 +69,18 @@ form {
     flex-direction: column;
     gap: 5px;
 }
-
 .full {
     grid-column: 1 / 3;
 }
-
 button {
     background-color: darkred;
     color: white;
     padding: 10px;
     border: none;
 }
-
 footer {
     background-color: darkred;
     color: white;
     text-align: center;
     padding: 12px;
 }
-
