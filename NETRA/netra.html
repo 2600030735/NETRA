@@ -8,6 +8,7 @@
     <title>NETRA - Mission Control</title>
 
     <link rel="stylesheet" href="netra.css">
+    <script src="netra.js" defer></script>
 </head>
 
 <body>
@@ -33,14 +34,15 @@
             <div class="status">
                 <span class="status-dot"></span>
                 Live - Simulated Telemetry
+                <span>SYSTEM ONLINE</span>
+                <strong id="clock">--:--:--</strong>
             </div>
-
+            <div>
             <button class="dispatch-btn">
                 Dispatch Mission
             </button>
 
         </div>
-
     </header>
 
 
@@ -99,8 +101,13 @@
 
         </section>
 
+        <section  id ="dashboard" class="Fleet-Overview">
+            <div>
+            <h2>Fleet Overview</h2>
+            <p>Monitor's all campus rover activities and status</p>
+            </div> 
+            <span class="Live-Tag">LIVE MONITORING</span>
+        </section>
     </main>
-
 </body>
-
 </html>
