@@ -61,6 +61,17 @@
                 <source media="(max-width:1080px)" srcset="kokushibo.jpg">
                 <source media="(min-width: 1640px)" srcset="kokushibo.jpg">
                 <img src="kokushibo.jpg" alt="Large Image" width="500">
-                      
+                <h2>CANVAS </h2>
+                      <canvas id ="mycanvas"
+                      width ="300"
+                      height="150"
+                      style="border:1px solid #000000;">
+                      </canvas>
+                      <script>
+                        var c = document.getElementById("mycanvas");
+                        var ctx = c.getContext("2d");
+                        ctx.fillStyle = "#FF0000";
+                        ctx.fillRect(30, 50, 150, 75);
+                        </script>
     </body>
 </html>
