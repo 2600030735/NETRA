@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SEMANTIC HTML</title>
+    </head>
+    <body>
+    <h2>IMAGES USING FIGURE AND FIGCAPTION TAGS </h2>
+        <figure>
+            <figure>
+            <img src="kokushibo.jpg" alt="kokushibo" width="300" height="150">
+            <figcaption>Kokushibo</figcaption>
+            <figure>
+            <img src="kokushibo.jpg" width="300" height="150" alt="levi">
+            <figcaption>Levi</figcaption>
+            </figure>
+          <img src ="kokushibo.jpg" alt="levi" width="300" height="150">
+        </figure>
+        <h2>CODE USING PRE TAG</h2>
+        <pre>
+           int a = 10;
+           int b = 20;
+        int sum = a + b;
+        system.out.println("Sum: " + sum);
+        This is a preformatted text block. 
+        It preserves whitespace and line breaks, 
+        making it useful for displaying code or other text that requires specific formatting.
+        </pre>
+        <h2>AUDIO</h2>
+        <audio controls>
+            <source src="My Recording.mp3" type="audio/mpeg">
+        </audio><br><br>
+        <h2>VIDEO</h2>
+        <video width="320" height="240" controls>
+            <source src="My Recording.mp4" type="video/mp4">
+            Your Browser Doesn't Support The Video Tag
+        </video><br>
+<h2>VIDEO WITH CAPTIONS (.VTT FILE)</h2>
+        <video width="320" height="240" controls>
+            <source src="My Recording.mp4" type="video/mp4">
+            <track src="subtitle.vtt"
+            kind="subtitles"
+            srclang="en" 
+            label="English"
+            default>
+            Your Browser Doesn't Support The Video Tag
+        </video><br>
+        <h2>PINTEREST EMBED</h2>
+        <iframe src="https://assets.pinterest.com/ext/embed.html?id=595249275794699153" height="354" width="450" frameborder="0" scrolling="no" ></iframe><br>
+        <h2>KL UNIVERSITY</h2>
+        <iframe src="http://kluniversity.in" height="315" width="560" frameborder="0" scrolling="no" allowfullscreen></iframe><br>
+        <h2>YOUTUBE VIDEO</h2>
+        <iframe src="https://youtu.be/s7H3Oe84wc4" height="315" width="560" frameborder="0" scrolling="no" allowfullscreen></iframe><br>
+        <h2>PDF USING EMBED</h2>
+        <embed src="Maths Moocs.pdf" width="500" height="375" type="application/pdf"><br>
+        <h2>PDF USING OBJECT</h2>
+            <object data="Maths Moocs.pdf" type="application/pdf" width="500" height="375">
+            Your browser does not support PDFs.
+            </object> 
+            <h2>PICTURE USING PICTURE TAG</h2>
+            <picture>
+                <source media="(max-width:1080px)" srcset="kokushibo.jpg">
+                <source media="(min-width: 1640px)" srcset="kokushibo.jpg">
+                <img src="kokushibo.jpg" alt="Large Image" width="500">
+                      
+    </body>
+</html>
