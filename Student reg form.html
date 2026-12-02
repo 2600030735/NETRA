@@ -1,24 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>  
-    <title>Student Registration Form</title>
-    </head>
-<body>
+  <head>
+    <title>Form Validation</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        margin: 30px;
+      }
+
+      input {
+        width: 300px;
+        padding: 8px;
+      }
+
+      button {
+        padding: 10px 20px;
+      }
+
+      .error {
+        color: red;
+      }
+
+      .success {
+        color: green;
+      }
+    </style>
+  </head>
+
+  <body>
     <h2>Student Registration Form</h2>
 
-    <form onsubmit="return validateForm()">
-        Username: <br/>
-       <input type="text" id="username"/>
-       <p id="usernameError" class="error"></p>
-       Password: <br/>
-       <input type="password" id="password"/>
-         <p id="passwordError" class="error"></p>
-         Email:<br/>
-       <input type="email" id="email"/>
-       <p id="emailError" class="error"></p>
-       <button type="submit">Register</button>
+    <form onsubmit="return validateForm();">
+      Username:<br />
+      <input type="text" id="username" />
+      <p id="userError" class="error"></p>
+
+      Password:<br />
+      <input type="password" id="password" />
+      <p id="passError" class="error"></p>
+
+      Email:<br />
+      <input type="text" id="email" />
+      <p id="emailError" class="error"></p>
+
+      <button type="submit">Register</button>
     </form>
+
     <p id="result"></p>
-    <script src ="reg form validation.js"></script>
-</body>
+
+    <script src="reg_form_validation.js"></script>
+  </body>
 </html>
