@@ -14,10 +14,15 @@
             document.write(Friends[0]+"<br>");
             document.write(Friends[1]+"<br>");
             document.write(Friends[2]+"<br>");
-            document.write(Friends[3]+"<br>");"<br>"
-            Friends.push("bhargava");"<br>"
-            document.write(Friends);
+            document.write(Friends[3]+"<br>");
+            Friends.push("bhargava"+"<br>");
+            console.log("After pushing: " + Friends);
             Friends.pop();
+            console.log("After popping: " + Friends);
+            Friends.shift();
+            console.log("After shifting: " + Friends);
+            Friends.unshift("Rohit");
+            console.log("After unshifting: " + Friends);
             document.write(Friends);
            </script>
     </body>
