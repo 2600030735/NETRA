@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Array objects in JavaScript
+        </title>
+
+    </head>
+    <body>
+        <Script>
+            
+            let Friends =[
+                {Name:"Abdul",Age:18,Marks:90},
+                {Name:"Aman",Age:19,Marks:95},
+                {Name:"Stephen",Age:18,Marks:85},
+                {Name:"Puneeth",Age:19,Marks:99},
+            ];
+            
+            document.write(Friends[0].Name);document.write("<br>");
+            document.write(Friends[1].Name);document.write("<br>");
+            document.write(Friends[2].Name);document.write("<br>");
+            document.write(Friends[3].Name);document.write("<br>");
+            
+            console.log(Friends[0].Name);
+            console.log(Friends[1].Name);
+            console.log(Friends[2].Name);
+            console.log(Friends[3].Name);
+            
+            let message =()=> "Hello Everyone";
+            document.write(message());
+            document.write("<br>");
+            
+            let addition = (a,b) => a+b;
+            document.write("Addition of 2 numbers is: "+ addition(5,10));
+            document.write("<br>");
+
+            let marks=[70,80,,63,78];
+            let result =marks.filter(marks => marks>70);
+            document.write("Marks greater than 70 are: "+result);
+            document.write("<br>");
+
+            let marks1=[77,89,90,55];
+            let result1 =marks1.map(marks=>marks+5);
+            document.write("Marks after adding 5 marks are: "+result1);
+            document.write("<br>");
+
+            let marks2=[75,44,36,98];
+            let total =marks2.reduce((sum,mark)=>{return sum+mark;},0);
+            document.write("Total marks are: "+total);
+            document.write("<br>");
+
+        </Script>
+        <Script>
+            let EmployeeDetails =[
+                {empid:101,empname:"Abdul",Empdep:"IT",empsalary:50000},
+                {empid:102,empname:"Aman",Empdep:"CSE",empsalary:60000},
+                {empid:103,empname:"Puneeth",Empdep:"ECE",empsalary:55000},
+                {empid:104,empname:"Stephen",Empdep:"EEE",empsalary:65000},
+            ];
+            let result3 = EmployeeDetails.filter(EmployeeDetails => EmployeeDetails.empsalary>30000);
+            document.write("Employees with salary greater than 30000 are: "+result3);
+            document.write("<br>");
+
+            let result4 = EmployeeDetails.map(EmployeeDetails => EmployeeDetails.empsalary+10000);
+            document.write("Employees with updated salary are: "+result4);
+            document.write("<br>");
+
+            let result5 = EmployeeDetails.reduce((sum,empsalary)=>{return sum+empsalary;},0);
+            document.write("Total salary of all employees is: "+result5);
+            document.write("<br>");
+         </Script>
+    </body>
+</html>
