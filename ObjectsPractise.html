@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang ="en">
+    <Head>
+        <title>
+            Object Practice
+        </title>
+    </Head>
+    <body>
+        <script>
+             let Employee =[
+                {id:101,name:"Abdul",dep:"IT",salary:50000},
+                {id:102,name:"Aman",dep:"CSE",salary:60000},
+                {id:103,name:"Puneeth",dep:"ECE",salary:55000},
+                {id:104,name:"Stephen",dep:"EEE",salary:65000},
+            ];
+            let Emp = Employee.filter(Employee => Employee.salary < 50000).map(Employee => Employee.name);
+            document.write("Employees with salary less than 50000 are: " + Emp.join(", "));
+            document.write("<br>");
+        </script>
+    </body>
+</html>

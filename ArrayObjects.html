@@ -52,22 +52,36 @@
         </Script>
         <Script>
             let EmployeeDetails =[
-                {empid:101,empname:"Abdul",Empdep:"IT",empsalary:50000},
-                {empid:102,empname:"Aman",Empdep:"CSE",empsalary:60000},
-                {empid:103,empname:"Puneeth",Empdep:"ECE",empsalary:55000},
-                {empid:104,empname:"Stephen",Empdep:"EEE",empsalary:65000},
+                {empid:101,empname:"Abdul",empdep:"IT",empsalary:50000},
+                {empid:102,empname:"Aman",empdep:"CSE",empsalary:60000},
+                {empid:103,empname:"Puneeth",empdep:"ECE",empsalary:55000},
+                {empid:104,empname:"Stephen",empdep:"EEE",empsalary:65000},
             ];
-            let result3 = EmployeeDetails.filter(EmployeeDetails => EmployeeDetails.empsalary>30000);
-            document.write("Employees with salary greater than 30000 are: "+result3);
+            console.log(EmployeeDetails);
+            for(let emp of EmployeeDetails){
+                document.write(emp.empid+" "+emp.empname+" "+emp.empdep+" "+emp.empsalary);
+                document.write("<br>");
+            }
+            let result3 = EmployeeDetails.filter(EmployeeDetails => EmployeeDetails.empsalary>30000).map(EmployeeDetails => EmployeeDetails.empname);
+            document.write("Employees with salary greater than 30000 are: "+result3.join(", "));
             document.write("<br>");
 
-            let result4 = EmployeeDetails.map(EmployeeDetails => EmployeeDetails.empsalary+10000);
+            let result4 = EmployeeDetails.map(EmployeeDetails => empsalary=empsalary+ empsalary*0.1);
             document.write("Employees with updated salary are: "+result4);
             document.write("<br>");
 
-            let result5 = EmployeeDetails.reduce((sum,empsalary)=>{return sum+empsalary;},0);
+            let result5 = EmployeeDetails.reduce((sum,emp)=>  sum+emp.empsalary,0);
             document.write("Total salary of all employees is: "+result5);
             document.write("<br>");
+
+            let result6 =result5/EmployeeDetails.length;
+            document.write("Average salary of all employees is: "+result6);
+            document.write("<br>");
+            let cseemp = EmployeeDetails.filter(EmployeeDetails => EmployeeDetails.empdep=="CSE").map(EmployeeDetails => EmployeeDetails.empname);
+            document.write("<br>Employees in CSE department are: ");
+            document.write(cseemp.join(", "));
+            document.write("<br>");
          </Script>
+         
     </body>
 </html>
