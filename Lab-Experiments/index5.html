@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Course Enrollment Management System</title>
+  <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Online Course Enrollment Management System</h1>
+
+    <div class="controls">
+      <label for="department">Department:</label>
+      <select id="department"></select>
+      <label for="course">Course:</label>
+      <select id="course"></select>
+    </div>
+
+    <h2>Student Records</h2>
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Roll No</th><th>Course</th><th>Department</th><th>Status</th></tr>
+      </thead>
+      <tbody id="records"></tbody>
+    </table>
+
+    <h2>Enrollment Details</h2>
+    <div class="summary">
+      <p><b>Selected Department:</b> <span id="selectedDept"></span></p>
+      <p><b>Students:</b> <span id="studentNames"></span></p>
+      <p><b><span class="courseLabel"></span> Students:</b> <span id="courseStudents"></span></p>
+      <p><b>Total Enrolled in <span class="courseLabel"></span>:</b> <span id="total"></span></p>
+    </div>
+  </div>
+  <script src="index5.js"></script>
+</body>
+</html>
