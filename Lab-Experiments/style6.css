@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff7ed;
+  text-align: center;
+  padding: 24px;
+}
+
+h1 {
+  color: #c2410c;
+}
+
+button {
+  background: #ea580c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  color: #b91c1c;
+}
+
+#restaurants {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  width: 220px;
+  padding: 16px;
+  border-top: 5px solid #ea580c;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
