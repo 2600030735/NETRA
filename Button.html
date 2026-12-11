@@ -1,0 +1,57 @@
+<html>
+    <body>
+        <h2>Student Details </h2>
+        Enter The Name :
+        <input type = "text" id="studentName" />
+        <button onclick = "displayName()">Show</button>
+        <button onclick = "displayMe()">Change</button>
+        <button onclick ="changeMyBackground()">Change My BackGround</button>
+        <button onclick ="alertName()">AlertBox</button>
+        <button onclick ="confirmName()">ConfirmBox</button>
+        <button oncick = "promptName()">Promptbox</button>
+        <button onclick = "hidename()">Hide</button>
+        <button onclick ="reset()">Reset</button>
+        <p id="result"></p>
+<script>
+    function displayName(){
+        let name  = documnet.getElementById("studentName").value;
+        documnet.getElementById("result").textContent = "Welcome" + name;
+    }
+    function alertname(){
+        let name = documnet.getElementById("studentName").value;
+        alert("Welcome "+name);
+    }
+    function hidename(){
+        document.getElementById("result").textContent="";
+    }
+    function changeMe(){
+        let name =  document.getElementById("studentName").value;
+        document.getElementsById("result").innerHTML = "Welcome <b>" +name+"</b>"
+    }
+    function changeMyBackground(){
+        documnet.getElementById("result").style.backgroundColor ="black";
+    }
+    function confirmName(){
+    let name = documnet.getElementById("studentName").value;
+    let result = confirm("Are you Sure You Want To Continue?");
+    if(result){
+        document.getElementById("result").textContent = "Welcome" +name+"!";
+    }else{
+        document.getElementById("result").textContent ="Action Cancelled.";
+    }
+    }
+    function promptname(){
+        let name = documnet.getElementById("studentName").value;
+        let result = prompt("Please Enter Your Name :",name);
+        if(result){
+            documnet.getElementById("result").textContent="Welcome"+result + "!";
+        }
+    }
+    function reset(){
+        doucmnet.getElementById("studentName").value = "";
+        document.getElementsById("result").textContent ="";
+        document.getElementById("result").style.backgroundColor = "Black"
+    }
+</script>
+    </body>
+</html>
