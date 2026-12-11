@@ -8,7 +8,16 @@ async function loadRestaurants() {
   container.innerHTML = "";
 
   try {
-    const response = await fetch("restaurants.json");
+    const data = [
+  { name: "Spice Garden", category: "South Indian", location: "Vijayawada" },
+  { name: "Food Palace",  category: "North Indian", location: "Hyderabad" },
+  { name: "Pizza Corner", category: "Fast Food",    location: "Coimbatore" },
+  { name: "Tasty Bites",  category: "Chinese",      location: "Chennai" },
+  { name: "Green Leaf",   category: "Vegetarian",   location: "Madurai" }
+];
+const response = await fetch(
+  "data:application/json," + encodeURIComponent(JSON.stringify(data))
+);
 
     // fetch() does not throw on 404, so check the status
     if (!response.ok) {
