@@ -1,48 +1,76 @@
 <!DOCTYPE html>
- <html lang="en">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Train Timetable</title>
-<style>
-table { border-collapse: collapse; width: 60%; }
-th, td { border: 1px solid black; padding: 8px; text-align: center; }
-th { background-color: #d9ebe6; }
-</style>
+  <meta charset="UTF-8">
+  <title>Text Menu</title>
+  <style>
+    body {
+      background: #111;
+      color: #0f0;
+      font-family: "Courier New", monospace;
+      padding: 30px;
+    }
+    pre { font-size: 18px; }
+    button, input {
+      background: #000;
+      color: #0f0;
+      border: 1px solid #0f0;
+      font-family: inherit;
+      font-size: 16px;
+      padding: 6px 12px;
+      margin: 4px 4px 4px 0;
+    }
+    button:hover { background: #0f0; color: #000; cursor: pointer; }
+    #output { margin-top: 20px; min-height: 40px; }
+  </style>
 </head>
 <body>
-<h2>Express Train Timetable</h2>
-<table>
-<caption>Weekly Timetable</caption>
-<thead>
-<tr>
-<th rowspan="2">Train</th>
-<th colspan="2">Timings</th>
-<th rowspan="2">Days</th>
-</tr>
-<tr>
-<th>Arrival</th>
-<th>Departure</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>12701</td>
-<td>06:10</td>
-<td>06:15</td>
-<td rowspan="2">Daily</td>
-</tr>
-<tr>
-<td>12702</td>
-<td>18:40</td>
-<td>18:45</td>
-</tr>
-</tbody>
-<tfoot>
-<tr>
-<td colspan="4">Note: Platform numbers may change</td>
-</tr>
-</tfoot>
-</table>
+
+<pre>
++--------------------------------------+
+|              MAIN MENU               |
++--------------------------------------+
+| 1. Say hello                         |
+| 2. Show about                        |
+| 3. Quit                              |
++--------------------------------------+
+</pre>
+
+<div>
+  <button onclick="choose(1)">1</button>
+  <button onclick="choose(2)">2</button>
+  <button onclick="choose(3)">3</button>
+</div>
+
+<div id="nameBox" style="display:none; margin-top:15px;">
+  Your name: <input id="name" type="text">
+  <button onclick="hello()">OK</button>
+</div>
+
+<div id="output"></div>
+
+<script>
+  const out = document.getElementById("output");
+  const nameBox = document.getElementById("nameBox");
+
+  function choose(n) {
+    nameBox.style.display = "none";
+    if (n === 1) {
+      nameBox.style.display = "block";
+      out.textContent = "";
+    } else if (n === 2) {
+      out.textContent = "A simple text-based interface.";
+    } else if (n === 3) {
+      out.textContent = "Bye!";
+    }
+  }
+
+  function hello() {
+    const name = document.getElementById("name").value.trim() || "stranger";
+    out.textContent = "Hello, " + name + "!";
+    nameBox.style.display = "none";
+  }
+</script>
+
 </body>
 </html>
